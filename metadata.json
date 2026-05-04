@@ -1,0 +1,6 @@
+{
+  "name": "GujaratiConnect",
+  "description": "Professional multi-language translator and transcriber for Gujarati, featuring real-time speech-to-text and translation history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI Translation", "Speech Recognition", "Responsive Design"]
+}
